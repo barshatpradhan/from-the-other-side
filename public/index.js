@@ -1,5 +1,5 @@
 try {
-    const data = await fetch("/api")
+    const data = await fetch("/data/data.json")
     const response = await data.json()
     renderCards(response)
 } catch (err) {

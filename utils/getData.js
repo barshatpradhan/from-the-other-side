@@ -4,8 +4,8 @@ import fs from 'node:fs/promises'
 export async function getData() {
     
     try {
-        let data = await fetch('data/data.json');
-        let d = await data.json();
+        const data = await fetch('/data/data.json');
+        const d = await data.json();
         return d;
         // const pathJSON = path.join('data', 'data.json');
         // const data = await fs.readFile(pathJSON, 'utf-8');
