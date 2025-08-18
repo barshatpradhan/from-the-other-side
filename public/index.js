@@ -1,10 +1,14 @@
-try {
+async function loadData(){
+  try {
     const data = await fetch("/data/data.json")
     const response = await data.json()
     renderCards(response)
 } catch (err) {
     console.log(err)
 }
+}
+
+loadData();
 
 function renderCards(cardsData) {
     const container = document.querySelector(".cards-container")
